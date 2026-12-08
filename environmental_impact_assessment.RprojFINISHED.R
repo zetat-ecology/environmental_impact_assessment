@@ -693,4 +693,7 @@ ggplot(clean_bog_events, aes(x = Hillside, fill = Hillside)) +
     table(veg_south_samples$scientificName)[invas_targets]
     #Rhododendron ponticum had 7 occurrences on the southern slope 
     
+    #You have reached the end of the code ! Congrats. 
+    
+
 
