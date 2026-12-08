@@ -15,4 +15,4 @@ target_notes.csv is the csv.file I created from combining target notes and locat
 AI use statement: 
 I did not use Generative AI in the creation of this assignment and code. Code was created by me with reference to past class notes, online RStudio handbooks (ex: Rana, Suresh & Dhyani, Rupesh & Thakur, Shinny & Rawat, Rajendra Singh & Mukherjee, Sandipan & Bhatt, Indra. (2020). Training Manual On Statistical Analysis Using R: A Guide For Beginners In Ecology.), and the R help page. 
 
-(there are probably mistakes, I did my best to catch them and edit the data to be more usable) 
+(there are probably mistakes, I did my best to catch them and edit the data to be more usable. I tidied up my script and used headings for legibility after I finalized code for certain plots/code, etc.) 
